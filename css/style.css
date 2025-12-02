@@ -1,0 +1,153 @@
+/* Fix scrolling for whole page */
+html, body {
+    height: auto !important;
+    min-height: 100% !important;
+    overflow-y: auto !important;
+}
+
+/* Prevent containers from blocking scrolling */
+.container, .main-container {
+    overflow: visible !important;
+}
+
+/* Make cards expand naturally */
+.card {
+    height: auto !important;
+}
+
+/* Ensure modal doesn't lock background scroll */
+.modal-open {
+    overflow-y: auto !important;
+}
+
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+.navbar {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 10px 15px !important;
+}
+.main-container {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding: 20px;
+    max-height: calc(100vh - 100px);
+    overflow: hidden;
+}
+.stat-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+}
+.stat-card h3 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.stat-card i {
+    font-size: 1.5rem !important;
+}
+.stat-card-2 {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    box-shadow: 0 5px 15px rgba(245, 87, 108, 0.4);
+}
+.stat-card-2:hover {
+    box-shadow: 0 8px 25px rgba(245, 87, 108, 0.6);
+}
+.stat-card-3 {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    box-shadow: 0 5px 15px rgba(79, 172, 254, 0.4);
+}
+.stat-card-3:hover {
+    box-shadow: 0 8px 25px rgba(79, 172, 254, 0.6);
+}
+.feature-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: 15px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.feature-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+.feature-card .card-body {
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+    border: none;
+    padding: 12px 15px;
+}
+.card-header h5 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1rem;
+}
+.btn-modern {
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-weight: 500;
+    transition: all 0.3s;
+    font-size: 0.85rem;
+}
+.btn-modern:hover {
+    transform: scale(1.05);
+}
+.btn-xs {
+    padding: 2px 8px;
+    font-size: 0.75rem;
+}
+.list-group-item {
+    border-radius: 8px !important;
+    margin-bottom: 5px;
+    border: 1px solid #e9ecef;
+    transition: all 0.3s;
+    padding: 8px 12px;
+}
+.list-group-item:hover {
+    background: #f8f9fa;
+    transform: translateX(3px);
+}
+.table {
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 0.85rem;
+}
+.table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+.table th, .table td {
+    padding: 8px;
+}
+h6 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+} 
+
